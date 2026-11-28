@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZEVEEO DIGITAL | Admin Login</title>
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: #101827;
+            font-family: Arial, sans-serif;
+        }
+
+        .login-box {
+            width: min(90%, 400px);
+            padding: 35px;
+            background: white;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        h1 { color: #101827; }
+        p { color: #64748b; }
+
+        input, button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 15px;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        input { border: 1px solid #cbd5e1; }
+
+        button {
+            border: none;
+            background: #f5a000;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .show-password {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    color: #475569;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.show-password input {
+    width: auto;
+    margin: 0;
+    cursor: pointer;
+}
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h1>ZEVEEO DIGITAL</h1>
+        <p>Private Admin Login</p>
+
+        <form id="loginForm">
+            <input id="username" placeholder="Admin Username" required>
+            <input id="password" type="password"
+       placeholder="Admin Password" required>
+
+<label class="show-password">
+    <input type="checkbox" id="showPassword">
+    Show Password
+</label>
+            <button type="submit">Login</button>
+        </form>
+
+        <p id="loginStatus"></p>
+    </div>
+
+<script>
+const loginForm = document.getElementById("loginForm");
+
+loginForm.addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const username = document.getElementById("username").value.trim();
+    const password = document.getElementById("password").value;
+    const status = document.getElementById("loginStatus");
+
+    status.textContent = "Checking credentials...";
+    status.style.color = "blue";
+
+    try {
+        const response = await fetch("/api/admin/login", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({ username, password })
+        });
+
+        const result = await response.json();
+
+        if (!response.ok) {
+            throw new Error(result.message);
+        }
+
+        status.textContent = "Login successful!";
+        status.style.color = "green";
+
+        window.location.href = "/admin/dashboard";
+
+    } catch (error) {
+        status.textContent = error.message || "Login failed.";
+        status.style.color = "red";
+    }
+});
+// SHOW / HIDE PASSWORD
+const passwordInput = document.getElementById("password");
+const showPassword = document.getElementById("showPassword");
+
+showPassword.addEventListener("change", function() {
+    passwordInput.type = this.checked ? "text" : "password";
+});
+</script>
+</body>
+</html>
+
+

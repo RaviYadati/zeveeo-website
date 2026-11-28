@@ -4,122 +4,248 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zeveeo Digital | Digital Solutions</title>
+
+    <meta name="description" content="Zeveeo Digital provides professional website design, digital marketing and lead generation solutions for businesses.">
+
+    <title>Zeveeo Digital | Website Design & Digital Marketing</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- HEADER -->
     <header>
-        <div class="logo">ZEVEEO DIGITAL</div>
+        <div class="logo">    <img src="images/logo.webp" alt="ZEVEEO Digital Logo"> </div>
 
         <nav>
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#services">Services</a>
+            <a href="#why-us">Why Us</a>
             <a href="#contact">Contact</a>
         </nav>
+
+        <a href="#contact" class="header-btn">Get In Touch</a>
     </header>
 
+
+    <!-- HERO SECTION -->
     <section id="home" class="hero">
-        <h1>Grow Your Business Online</h1>
 
-        <p>
-            We create professional websites and digital
-            marketing solutions to grow your business.
-        </p>
+        <div class="hero-content">
 
-        <button onclick="showMessage()">
-            Get Started
-        </button>
+            <span class="hero-tag">
+                DIGITAL SOLUTIONS FOR BUSINESS GROWTH
+            </span>
+
+            <h1>
+                Build Your Digital Presence.
+                <span>Grow Your Business.</span>
+            </h1>
+
+            <p>
+                We help businesses grow online with professional
+                website design, digital marketing and lead
+                generation solutions.
+            </p>
+
+            <div class="hero-buttons">
+                <button onclick="showMessage()">
+                    Start Your Project
+                </button>
+
+                <a href="#services" class="secondary-btn">
+                    Explore Services
+                </a>
+            </div>
+
+        </div>
+
     </section>
 
+
+    <!-- ABOUT SECTION -->
     <section id="about">
-        <h2>About Zeveeo Digital</h2>
-        <p>
-            We help businesses build their online presence
-            through technology and digital marketing.
-        </p>
+
+        <div class="section-heading">
+            <span>ABOUT US</span>
+            <h2>Your Business Deserves a Strong Digital Presence</h2>
+            <p>
+                We help businesses establish their online presence
+                through creative design and digital solutions.
+            </p>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-box">
+                <h3>Our Approach</h3>
+                <p>
+                    We focus on understanding your business goals
+                    and creating digital solutions that connect
+                    your business with potential customers.
+                </p>
+            </div>
+
+            <div class="about-box">
+                <h3>Our Mission</h3>
+                <p>
+                    To make professional digital solutions
+                    accessible to businesses and help them
+                    build their online presence.
+                </p>
+            </div>
+
+        </div>
+
     </section>
 
-    <section id="services">
-        <h2>Our Services</h2>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services-section">
+
+        <div class="section-heading">
+            <span>OUR SERVICES</span>
+            <h2>Digital Solutions for Your Business</h2>
+            <p>
+                Everything your business needs to establish
+                and grow its online presence.
+            </p>
+        </div>
 
         <div class="services">
+
             <div class="service-card">
+                <div class="service-icon">01</div>
                 <h3>Website Design</h3>
-                <p>Professional business websites.</p>
+                <p>
+                    Professional, responsive and business-focused
+                    websites designed for your customers.
+                </p>
             </div>
 
             <div class="service-card">
+                <div class="service-icon">02</div>
                 <h3>Digital Marketing</h3>
-                <p>Grow your brand online.</p>
+                <p>
+                    Digital marketing strategies to improve
+                    your brand visibility and online reach.
+                </p>
             </div>
 
             <div class="service-card">
+                <div class="service-icon">03</div>
                 <h3>Lead Generation</h3>
-                <p>Generate potential customer leads.</p>
+                <p>
+                    Marketing campaigns and enquiry strategies
+                    to help attract potential customers.
+                </p>
             </div>
+
         </div>
+
     </section>
 
-   
-<section id="contact">
-    <h2>Let's Talk About Your Business</h2>
-    <p>Tell us about your project. We would love to help.</p>
 
-    <form id="contactForm">
+    <!-- WHY CHOOSE US -->
+    <section id="why-us">
 
-        <input
-            type="text"
-            id="name"
-            placeholder="Your Name"
-            required
-        >
+        <div class="section-heading">
+            <span>WHY CHOOSE US</span>
+            <h2>Simple Solutions. Clear Business Goals.</h2>
+        </div>
 
-        <input
-            type="email"
-            id="email"
-            placeholder="Your Email"
-            required
-        >
+        <div class="why-grid">
 
-        <input
-            type="tel"
-            id="phone"
-            placeholder="Your Phone Number"
-            required
-        >
+            <div class="why-card">
+                <h3>Business Focused</h3>
+                <p>Solutions designed around your business needs.</p>
+            </div>
 
-        <textarea
-            id="message"
-            placeholder="Tell us about your requirements"
-            required
-        ></textarea>
+            <div class="why-card">
+                <h3>Mobile Friendly</h3>
+                <p>Websites designed for desktop and mobile users.</p>
+            </div>
 
-        <button type="submit">Submit Enquiry</button>
+            <div class="why-card">
+                <h3>Clear Communication</h3>
+                <p>Transparent project discussions and updates.</p>
+            </div>
 
-        <p id="formStatus" role="status"></p>
+            <div class="why-card">
+                <h3>Ongoing Support</h3>
+                <p>Website maintenance and technical assistance.</p>
+            </div>
 
-    </form>
+        </div>
 
-</section>
+    </section>
 
 
-<a
-    href="https://wa.me/919844111919"
-    class="whatsapp-button"
-    target="_blank"
-    rel="noopener noreferrer"
->
-    WhatsApp Us
-</a>
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+
+        <div class="section-heading">
+            <span>CONTACT US</span>
+            <h2>Let's Build Something Together</h2>
+            <p>
+                Tell us about your business requirements.
+                Let's discuss your next project.
+            </p>
+        </div>
+
+        <form id="contactForm">
+
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <input type="tel" id="phone"
+                   placeholder="Your Phone Number" required>
+
+            <textarea id="message"
+                      placeholder="Tell us about your requirements"
+                      required></textarea>
+
+            <button type="submit">Send Your Enquiry</button>
+
+            <p id="formStatus" role="status"></p>
+
+        </form>
+
+    </section>
 
 
+    <!-- WHATSAPP BUTTON -->
+    <!-- Keep your existing WhatsApp number here -->
+    <a href="https://wa.me/919844111919"
+       class="whatsapp-button"
+       target="_blank"
+       rel="noopener noreferrer">
 
+        WhatsApp Us
+
+    </a>
+
+
+    <!-- FOOTER -->
     <footer>
-        <p>© 2026 Zeveeo Digital. All rights reserved.</p>
+
+        <div class="footer-content">
+            <h3>ZEVEEO DIGITAL</h3>
+
+            <p>
+                Website Design | Digital Marketing | Lead Generation
+            </p>
+
+            <p>© 2026 Zeveeo Digital. All rights reserved.</p>
+        </div>
+
     </footer>
+
 
     <script src="script.js"></script>
 

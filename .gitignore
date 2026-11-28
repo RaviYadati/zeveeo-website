@@ -2,3 +2,27 @@
 Thumbs.db
 .env
 node_modules/
+*.db
+*.db-shm
+*.db-wal
+# Dependencies
+node_modules/
+backend/node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
